@@ -1,0 +1,9 @@
+Test Case ID,Module,Scenario,Precondition,Test Steps,Test Data,Expected Result,Priority,Test Type
+TC_SD_001,Login,Verify valid user login,User is on login page,"Enter valid username; Enter valid password; Click Login","standard_user / secret_sauce",User should navigate to Products page,High,Smoke
+TC_SD_002,Login,Verify locked user login error,User is on login page,"Enter locked username; Enter password; Click Login","locked_out_user / secret_sauce",Error message should be displayed,High,Negative
+TC_SD_003,Products,Verify products are displayed,User is logged in,"Login with valid user; Observe products page","standard_user / secret_sauce",Product list should be visible,High,Functional
+TC_SD_004,Cart,Verify add product to cart,User is on products page,"Click Add to Cart for first product; Check cart badge","Sauce Labs Backpack",Cart badge should show 1,High,Functional
+TC_SD_005,Cart,Verify remove product from cart,Product is added to cart,"Click Remove button; Check cart badge","Sauce Labs Backpack",Cart badge should be removed,Medium,Regression
+TC_SD_006,Checkout,Verify checkout mandatory fields,User is on checkout page,"Keep First Name empty; Click Continue","Blank first name",Validation error should be displayed,High,Negative
+TC_SD_007,Checkout,Verify successful checkout,Product is in cart,"Open cart; Checkout; Enter details; Finish order","Rajesh / QA / 12345",Order completion message should be displayed,High,E2E
+TC_SD_008,Logout,Verify logout functionality,User is logged in,"Open menu; Click Logout","standard_user",User should return to login page,Medium,Regression
